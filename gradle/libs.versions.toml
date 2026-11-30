@@ -11,7 +11,7 @@ spotless = "8.12.0"
 springDependencyManagement = "1.1.7"
 springboot = "4.2.0"
 springdoc = "3.2.1"
-swagger = "7.27.0"
+swagger = "7.28.0"
 testcontainers = "2.0.5"
 
 [libraries]
