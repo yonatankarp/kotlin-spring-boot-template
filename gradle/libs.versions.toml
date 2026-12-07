@@ -2,7 +2,7 @@
 
 jooqDockerPlugin = "9.0.13"
 jvmTarget = "25"
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 kotest = "6.2.7"
 kotlinLogging = "8.0.7"
 mockk = "1.14.13"
