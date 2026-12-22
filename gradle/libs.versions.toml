@@ -1,6 +1,6 @@
 [versions]
 
-jooqDockerPlugin = "9.0.13"
+jooqDockerPlugin = "9.0.14"
 jvmTarget = "25"
 kotlin = "2.5.0"
 kotest = "6.3.0"
